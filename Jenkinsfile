@@ -37,7 +37,7 @@ pipeline {
                 withCredentials([
                     string(credentialsId: 'azure-clientId',       variable: 'AZ_CLIENT_ID'),
                     string(credentialsId: 'azure-clientSecret',   variable: 'AZ_CLIENT_SECRET'),
-                    string(credentialsId: 'azure-tenantId',       variable: 'AZ_TENANT_ID'),
+                    string(credentialsId: 'tenantId',       variable: 'AZ_TENANT_ID'),
                     string(credentialsId: 'azure-subscriptionId', variable: 'AZ_SUBSCRIPTION_ID')
                 ]) {
                     sh '''
